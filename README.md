@@ -16,6 +16,7 @@
     <a href="https://dotnet.microsoft.com/" target="_blank" style="margin-right:1em;"><img src="icons/NETcore.svg" alt=".NET Core" style="width:40px;"></a>
     <a href="https://www.python.org" target="_blank" style="margin-right:1em;"><img src="icons/python.png" alt="Python" style="width:40px;"></a>
     <a href="https://th.wikipedia.org/wiki/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%8B%E0%B8%B5%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%AA%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%AA" target="_blank" style="margin-right:1em;"><img src="icons/CPlus.png" alt="C-Plus" style="width:40px;"></a>
+    <a href="https://www.typescriptlang.org" target="_blank" style="margin-right:1em;"><img src="icons/Typescript_logo_2020.svg" alt="Typescript" style="width:40px;"></a>
 </p>
 
 ## 🔧 Tools:
@@ -29,6 +30,7 @@
     <a href="https://getbootstrap.com" target="_blank" style="margin-right:1em;"><img src="icons/Bootstrap.svg" alt="Bootstrap" style="width:40px;"></a>
     <a href="https://cakephp.org/" target="_blank" style="margin-right:1em;"><img src="icons/Cake-PHP.png" alt="Cake PHP" style="width:60px;"></a>
     <a href="https://laravel.com/" target="_blank" style="margin-right:1em;"><img src="icons/Laravel.png" alt="Laravel" style="width:40px;"></a>
+    <a href="https://svelte.dev" target="_blank" style="margin-right:1em;"><img src="icons/svelte.png" alt="Typescript" style="width:40px;"></a>
 </p>
 
 ## 📊 GitHub Stats:
